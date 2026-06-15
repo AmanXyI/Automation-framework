@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg2-binary
+pytest
+playwright
+pytest-playwright
+requests
+httpx
+pytest-json-report
+python-dotenv
+websockets
+pydantic
+pydantic-settings
+apscheduler>=3.10.0
