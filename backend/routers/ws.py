@@ -10,7 +10,6 @@ async def execution_ws(execution_id: int, websocket: WebSocket):
     register_ws(execution_id, websocket)
     try:
         while True:
-            # Keep alive — client can send pings, we echo them
             data = await websocket.receive_text()
             if data == "ping":
                 await websocket.send_text("pong")
